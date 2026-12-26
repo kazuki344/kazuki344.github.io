@@ -9,7 +9,7 @@ alt_url: /en/
   <img src="{{ '/images/profile_top.jpg' | relative_url }}" alt="Photo 1" class="hero-photo-tr">
   <img src="{{ '/images/profile_bottom.jpg' | relative_url }}" alt="Photo 2" class="hero-photo-bl">
   <div class="hero-profile">
-    <h2>谷吉（Kazuki Taniyoshi）</h2>
+    <h2>◯◯　◯◯</h2>
     <div>所属：〇〇大学 〇〇学部 / 〇〇研究科</div>
     <div>連絡先：name [at] university.ac.jp</div>
     <div>
