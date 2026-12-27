@@ -16,6 +16,6 @@ alt_url: /en/activity/
 
   <div class="section-title">2027年1月</div>
   <div class="list-item">
-    <div class="list-item-text">〇〇プロジェクトに関するデータ共有・共同研究を実施しました。</div>
+    <div class="list-item-text">個人ホームページを開設しました。研究活動などを随時更新していきたいと思います。</div>
   </div>
 </div>
