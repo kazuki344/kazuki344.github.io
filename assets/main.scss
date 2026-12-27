@@ -214,4 +214,21 @@ body {
     width: 100%;
     max-width: 280px;
   }
+
+    /* --- 研究テーマごとの引用文献（小さめ表記） --- */
+  .references {
+    margin-top: 12px;
+    font-size: 0.82em;
+    line-height: 1.5;
+    color: #555555;
+  }
+  
+  .references p {
+    margin: 0 0 4px 0;
+  }
+  
+  .references a {
+    color: #444444;
+    text-decoration: underline;
+  }
 }
