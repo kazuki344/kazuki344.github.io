@@ -12,6 +12,7 @@ alt_url: /en/
     <h2>谷吉 和貴</h2>
     <div>所属：京都大学大学院農学研究科</div>
     <div>連絡先：taniyoshi.kazuki.2t [at] kyoto-u.ac.jp</div>
+    <div>キーワード：光合成、遺伝的多様性、環境ストレス、収量、イネ、ダイズ</div>
     <div>
       その他のリンク：
       <a href="https://researchmap.jp/KazukiTaniyoshi?lang=ja" target="_blank">researchmap</a> /
