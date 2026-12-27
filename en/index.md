@@ -23,7 +23,5 @@ alt_url: /
 
 <div class="section-list" style="padding: 32px 16px 64px;">
   <div class="section-title">News</div>
-  <div class="list-item"><div class="list-item-text">Dec 2026 — Contributed a photosynthetic induction dataset to an international collaborative research project.</div></div>
-  <div class="list-item"><div class="list-item-text">Aug 2026 — Completed a draft manuscript on soybean canopy photosynthesis under fluctuating light.</div></div>
-  <div class="list-item"><div class="list-item-text">Jan 2026 — Launched this personal website.</div></div>
+  <div class="list-item"><div class="list-item-text">Jan 2027 — Launched this personal website.</div></div>
 </div>
