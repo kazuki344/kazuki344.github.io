@@ -1,5 +1,5 @@
 ---
-layout: base
+layout: default
 title: Top
 lang: ja
 alt_url: /en/
