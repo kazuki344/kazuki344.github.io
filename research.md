@@ -7,7 +7,7 @@ alt_url: /en/research/
 ---
 
 <div class="section-list">
-  <div class="section-title">研究内容 1：◯◯</div>
+  <div class="section-title">研究内容 1：変動光に対する光合成応答の改良</div>
   <div class="list-item">
     <div class="list-item-text">
       ◯◯を研究しています。
