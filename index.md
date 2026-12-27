@@ -6,11 +6,11 @@ alt_url: /en/
 ---
 
 <div class="hero-banner">
-  <img src="{{ '/images/profile_top.jpg' | relative_url }}" alt="Photo 1" class="hero-photo-tr">
-  <img src="{{ '/images/profile_bottom.jpg' | relative_url }}" alt="Photo 2" class="hero-photo-bl">
+  <img src="{{ '/images/soybean_01.jpg' | relative_url }}" alt="Photo 1" class="hero-photo-tr">
+  <img src="{{ '/images/rice_01.jpg' | relative_url }}" alt="Photo 2" class="hero-photo-bl">
   <div class="hero-profile">
     <h2>谷吉 和貴</h2>
-    <div>所属：京都大学 〇〇学部 / 〇〇研究科</div>
+    <div>所属：京都大学大学院農学研究科</div>
     <div>連絡先：taniyoshi.kazuki.2t [at] kyoto-u.ac.jp</div>
     <div>
       その他のリンク：
