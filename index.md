@@ -6,8 +6,8 @@ alt_url: /en/
 ---
 
 <div class="hero-banner">
-  <img src="{{ '/images/soybean_01.jpg' | relative_url }}" alt="Photo 1" class="hero-photo-tr">
-  <img src="{{ '/images/rice_01.jpg' | relative_url }}" alt="Photo 2" class="hero-photo-bl">
+  <img src="/images/soybean_01.jpg" alt="Photo 1" class="hero-photo-tr">
+  <img src="/images/rice_01.jpg" alt="Photo 2" class="hero-photo-bl">
   <div class="hero-profile">
     <h2>谷吉 和貴</h2>
     <div>所属：京都大学大学院農学研究科</div>
