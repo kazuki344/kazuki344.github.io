@@ -2,32 +2,51 @@
 ---
 @import "minima";
 
-/* --- 全体の配色とフォント（明朝体・ライトグレー背景） --- */
+/* --- 全体の配色とフォント（モダンなゴシック体に変更） --- */
 body {
   background-color: #eaeaea;
   color: #222222;
-  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Georgia", "Times New Roman", serif;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", -apple-system, BlinkMacSystemFont, sans-serif;
   margin: 0;
+  line-height: 1.75;
 }
 
 .page-content {
   padding: 32px 0;
 }
 
-/* --- 全体の最大幅を「上限付き可変」にする --- */
+/* --- 全体の横幅を広くする（最大1140px） --- */
 .site-header .wrapper,
+.site-footer .wrapper,
 .section-list {
   width: 92%;
-  max-width: 960px;
+  max-width: 1140px;
   margin: 0 auto;
   box-sizing: border-box;
 }
 
-/* --- ヘッダー（ダークグレー帯＋現在ページのタブ強調） --- */
+/* --- リンクの強調を抑えめにする --- */
+a {
+  color: #333333;
+  text-decoration: none;
+  border-bottom: 1px solid #999999;
+  transition: opacity 0.2s;
+}
+a:visited {
+  color: #333333;
+}
+a:hover {
+  opacity: 0.7;
+  text-decoration: none;
+  border-bottom: 1px solid #222222;
+}
+
+/* --- ヘッダー（一列配置・バーとタブの高さを52pxで統一） --- */
 .site-header {
   background: linear-gradient(to bottom, #7a7a7a 0%, #555555 100%);
   border-top: none;
   border-bottom: none;
+  height: 52px;
   min-height: 52px;
   position: relative;
 }
@@ -36,6 +55,8 @@ body {
   display: flex;
   justify-content: flex-end;
   align-items: stretch;
+  height: 100%;
+  padding: 0 16px;
 }
 
 .site-title {
@@ -43,132 +64,180 @@ body {
 }
 
 .site-nav {
+  float: none;
   line-height: 52px;
+  height: 100%;
   display: flex;
   align-items: stretch;
 }
 
+/* minima標準の.triggerを横一列に強制 */
+.site-nav .trigger {
+  display: flex !important;
+  flex-direction: row;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  height: 100%;
+}
+
 .site-nav .page-link {
   color: #f0f0f0 !important;
-  padding: 0 clamp(12px, 2.5vw, 24px);
-  margin-right: 0 !important;
-  font-size: clamp(14px, 1.8vw, 16px);
-  text-decoration: none;
+  padding: 0 clamp(14px, 2.5vw, 28px);
+  margin: 0 !important;
+  font-size: 15px;
+  line-height: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  border-bottom: none;
   white-space: nowrap;
   transition: background-color 0.2s;
 }
 
 .site-nav .page-link:hover {
   background-color: rgba(34, 34, 34, 0.4);
+  opacity: 1;
 }
 
-/* 現在開いているページのタブ（黒っぽく強調） */
+/* 現在開いているページのタブ（黒く強調・縦幅いっぱい） */
 .site-nav .page-link.active {
   background-color: #222222;
   color: #ffffff !important;
-  font-weight: bold;
+  font-weight: 600;
 }
 
-/* EN / JP 切り替えボタン */
+/* EN / JP 切り替えボタン（同じ行・同じ高さに揃える） */
 .site-nav .lang-switch {
   color: #f0f0f0 !important;
-  margin-left: 12px;
+  margin-left: 8px;
   padding: 0 8px;
   font-size: 13px;
-  text-decoration: none;
+  height: 52px;
   display: flex;
   align-items: center;
+  border-bottom: none;
   white-space: nowrap;
 }
 
 .site-nav .lang-switch span {
-  border: 1px solid #cccccc;
+  border: 1px solid rgba(255, 255, 255, 0.6);
   border-radius: 3px;
-  padding: 2px 8px;
-  line-height: 1.4;
+  padding: 3px 10px;
+  line-height: 1.3;
 }
 
-/* --- Topページ上部：ダークグレー背景＋右上・左下の丸い写真（可変サイズ） --- */
+.site-nav .lang-switch:hover {
+  opacity: 1;
+}
+.site-nav .lang-switch:hover span {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* --- Topページ上部：ダークグレー背景＋右上・左下の丸い写真 --- */
 .hero-banner {
   background-color: #222222;
   color: #ffffff;
   position: relative;
   overflow: hidden;
-  min-height: 240px;
-  padding: clamp(28px, 6vw, 56px) clamp(16px, 4vw, 32px);
+  min-height: 260px;
+  padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 40px);
   display: flex;
   align-items: center;
   justify-content: center;
+  max-width: 1140px;
+  width: 92%;
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 
 .hero-profile {
   position: relative;
   z-index: 2;
   width: 90%;
-  max-width: 480px;
-  line-height: 1.8;
-  font-size: clamp(14px, 2vw, 16px);
+  max-width: 560px;
+  line-height: 1.85;
+  font-size: clamp(14px, 1.8vw, 15.5px);
   overflow-wrap: break-word;
 }
 
 .hero-profile h2 {
   color: #ffffff;
-  margin: 0 0 8px 0;
-  font-size: clamp(20px, 2.5vw, 24px);
-  font-weight: normal;
+  margin: 0 0 10px 0;
+  font-size: clamp(22px, 2.5vw, 26px);
+  font-weight: 500;
+  letter-spacing: 0.04em;
 }
 
+/* Topページ内のリンク（強調を抑えめに） */
 .hero-profile a {
-  color: #d0e2ff;
-  text-decoration: underline;
+  color: #e2e8f0;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.45);
+  text-decoration: none;
+}
+.hero-profile a:hover {
+  color: #ffffff;
+  border-bottom-color: #ffffff;
+  opacity: 1;
 }
 
-/* 右上の丸い写真 */
+/* Topページ内の「活動内容はこちら／研究内容はこちら」誘導エリア */
+.hero-nav-links {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.95em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+/* 右上・左下の丸い写真 */
 .hero-photo-tr {
   position: absolute !important;
   top: clamp(-50px, -4vw, -20px);
   right: clamp(-50px, -4vw, -20px);
-  width: clamp(110px, 18vw, 220px) !important;
-  height: clamp(110px, 18vw, 220px) !important;
+  width: clamp(120px, 18vw, 230px) !important;
+  height: clamp(120px, 18vw, 230px) !important;
   border-radius: 50% !important;
   object-fit: cover !important;
   background-color: #ffffff;
   z-index: 1;
 }
 
-/* 左下の丸い写真 */
 .hero-photo-bl {
   position: absolute !important;
   bottom: clamp(-50px, -4vw, -20px);
   left: clamp(-50px, -4vw, -20px);
-  width: clamp(100px, 16vw, 200px) !important;
-  height: clamp(100px, 16vw, 200px) !important;
+  width: clamp(110px, 16vw, 210px) !important;
+  height: clamp(110px, 16vw, 210px) !important;
   border-radius: 50% !important;
   object-fit: cover !important;
   background-color: #ffffff;
   z-index: 1;
 }
 
-/* --- 共通：細い黒線で区切るリスト・セクション --- */
+/* --- 共通：縦並び・細い黒線で区切るリスト --- */
 .section-list {
   padding: 0 16px;
 }
 
 .section-title {
-  font-size: clamp(16px, 2vw, 18px);
-  font-weight: normal;
-  margin: 24px 0 8px 0;
+  font-size: clamp(17px, 2vw, 19px);
+  font-weight: 600;
+  margin: 32px 0 8px 0;
   padding-bottom: 6px;
   border-bottom: 1.5px solid #222222;
 }
 
 .list-item {
-  padding: 18px 0;
-  border-bottom: 1px solid #444444;
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  gap: clamp(12px, 3vw, 24px);
+  align-items: flex-start;
+  gap: clamp(16px, 3vw, 32px);
+  padding: 20px 0;
+  border-bottom: 1px solid #999999;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .list-item-text {
@@ -178,22 +247,22 @@ body {
 }
 
 .list-item-photo {
-  flex: 0 0 clamp(120px, 25%, 200px);
+  flex: 0 0 clamp(160px, 24%, 240px);
 }
 
 .list-item-photo img {
   width: 100%;
   height: auto;
-  border: 1px solid #333333;
+  border: 1px solid #cccccc;
   background-color: #ffffff;
   display: block;
 }
 
-/* --- 研究テーマごとの引用文献（PC・スマホ共通、小さめ表記） --- */
+/* --- 研究テーマごとの引用文献 --- */
 .references {
   margin-top: 12px;
-  font-size: 0.78em;
-  line-height: 1.5;
+  font-size: 0.82em;
+  line-height: 1.55;
   color: #555555;
 }
 
@@ -203,34 +272,45 @@ body {
 
 .references a {
   color: #444444;
-  text-decoration: underline;
+  border-bottom: 1px solid #aaaaaa;
 }
 
-/* --- フッターの description を非表示にする --- */
-.site-footer .footer-col-3 {
-  display: none;
+/* --- フッター（© 2027 Kazuki Taniyoshi のみ） --- */
+.site-footer {
+  border-top: 1px solid #cccccc;
+  padding: 20px 0;
+  background-color: transparent;
 }
 
-/* --- スマホ表示（幅640px以下）の調整 --- */
+.footer-copy {
+  margin: 0;
+  font-size: 13px;
+  color: #666666;
+}
+
+/* --- スマホ表示（幅640px以下） --- */
 @media screen and (max-width: 640px) {
   .site-header .wrapper {
-    justify-content: space-between;
+    justify-content: center;
+  }
+  .site-nav .page-link {
+    padding: 0 12px;
+    font-size: 14px;
   }
   .hero-banner {
+    width: 100%;
     padding: 36px 20px;
-    min-height: auto;
   }
   .hero-photo-tr,
   .hero-photo-bl {
-    opacity: 0.85;
+    opacity: 0.8;
   }
   .list-item {
     flex-direction: column;
-    align-items: flex-start;
   }
   .list-item-photo {
     flex: none;
     width: 100%;
-    max-width: 280px;
+    max-width: 300px;
   }
 }
