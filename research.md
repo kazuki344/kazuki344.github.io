@@ -8,7 +8,7 @@ alt_url: /en/research/
 
 <div class="section-list">
   <div class="section-title">変動光に対する光合成応答の改良</div>
-  <div class="list-item">
+  <div class="list-item column">
     <div class="list-item-text">
       <p>
       作物が栽培される圃場環境では、雲の動きや風による葉の揺れ、自己遮蔽などにより、葉に当たる光の強さが秒〜分単位で激しく変動します。このような光の変動に対する光合成応答は、作物生産性に影響を与える重要な要因の一つです。
@@ -31,7 +31,7 @@ alt_url: /en/research/
   </div>
 
   <div class="section-title">○○に関する研究</div>
-  <div class="list-item">
+  <div class="list-item column">
     <div class="list-item-text">
       <p>○○を研究しています。</p>
       <div class="references">
