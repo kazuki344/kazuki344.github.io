@@ -313,26 +313,24 @@ a:hover {
   margin: 0 auto;            /* 中央揃え（左揃えにしたい場合はこの行を削除） */
 }
 
-/* --- 研究テーマごとの引用文献（横並び・右揃え） --- */
+/* --- 研究テーマごとの引用文献（横並び・スラッシュ区切り・右揃え） --- */
 .references {
   margin-top: 12px;
   font-size: 0.82em;
-  line-height: 1.55;
+  line-height: 1.6;
   color: #555555;
-  display: flex;
-  flex-wrap: wrap;          /* 画面幅が狭いときは自然に折り返す */
-  justify-content: flex-end; /* 右端揃え */
-  gap: 4px 16px;            /* 縦4px・横16pxの余白 */
-}
-
-.references p {
-  margin: 0;                /* 横並び時に余計な下余白が入らないようにする */
-  white-space: nowrap;      /* 1つの文献名の途中で改行されないようにする */
+  text-align: right;
 }
 
 .references a {
   color: #444444;
   border-bottom: 1px solid #aaaaaa;
+  white-space: nowrap; /* 1つの文献名の途中で改行されないようにする */
+}
+
+.references .ref-sep {
+  margin: 0 8px;
+  color: #888888;
 }
 
 /* --- フッター（© 2027 Kazuki Taniyoshi のみ） --- */
