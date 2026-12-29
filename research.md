@@ -29,16 +29,17 @@ alt_url: /en/research/
     </div>
   </div>
 
-  <div class="section-title">◯◯に関する研究</div>
+  <div class="section-title">○○に関する研究</div>
   <div class="list-item">
     <div class="list-item-text">
-      ◯◯を研究しています。
+      <p>○○を研究しています。</p>
       <div class="references">
-        <p><a href="https://doi.org/10.xxxx/xxxxx" target="_blank">◯◯ら (20XX) ◯◯学会第XX回講演会</a></p>
-        <p><a href="https://doi.org/10.xxxx/yyyyy" target="_blank">◯◯ら (20XX) ◯◯学会第XX回講演会</a></p>
+        <p>○○ら (20XX) ○○学会第XX回講演会</p>
+        <p>○○ら (20XX) ○○学会第XX回講演会</p>
+      </div>
     </div>
     <div class="list-item-photo">
-      <img src="{{ '/images/research_02.jpg' | relative_url }}" alt="Research Figure">
+      <img src="{{ '/images/research_2.jpg' | relative_url }}" alt="Research Figure">
     </div>
   </div>
 </div>
