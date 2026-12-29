@@ -24,6 +24,9 @@ alt_url: /research/
         <p><a href="https://doi.org/10.1111/ppl.13825" target="_blank">Taniyoshi et al. (2022) Physiol. Plant.</a></p>
         <p><a href="https://doi.org/10.1080/1343943X.2020.1777878" target="_blank">Taniyoshi et al. (2020) Plant Prod. Sci.</a></p>
     </div>
+      <div class="list-item-photo">
+      <img src="{{ '/images/ResearchFig01_en.jpg' | relative_url }}" alt="Research Figure">
+    </div>
   </div>
 
   <div class="section-title">Research 2: ◯◯</div>
