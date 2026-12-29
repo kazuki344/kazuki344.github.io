@@ -17,11 +17,11 @@ alt_url: /en/research/
       本研究では、イネが本来持つ自然の遺伝的多様性を活用し、変動光下での炭素獲得効率を高める育種素材の探索と、その生理的メカニズム（気孔応答・水分動態・生化学的プロセス）、および遺伝的要因の解明に取り組んでいます。
       </p>
       <div class="references">
-        <a href="https://doi.org/10.1093/jxb/eraf083" target="_blank">Taniyoshi et al. (2025) <em>J. Exp. Bot.</em></a>
+        <a href="https://doi.org/10.1080/1343943X.2020.1777878" target="_blank">Taniyoshi et al. (2020) <em>Plant Prod. Sci.</em></a>
         <span class="ref-sep">/</span>
         <a href="https://doi.org/10.1111/ppl.13825" target="_blank">Taniyoshi et al. (2022) <em>Physiol. Plant.</em></a>
         <span class="ref-sep">/</span>
-        <a href="https://doi.org/10.1080/1343943X.2020.1777878" target="_blank">Taniyoshi et al. (2020) <em>Plant Prod. Sci.</em></a>
+        <a href="https://doi.org/10.1093/jxb/eraf083" target="_blank">Taniyoshi et al. (2025) <em>J. Exp. Bot.</em></a>
       </div>
   </div>
     <div class="list-item-photo">
