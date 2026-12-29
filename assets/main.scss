@@ -15,12 +15,12 @@ body {
   padding: 32px 0;
 }
 
-/* --- 全体の横幅を広くする（最大1140px） --- */
+/* --- 全体の横幅を広くする（最大1280px） --- */
 .site-header .wrapper,
 .site-footer .wrapper,
 .section-list {
   width: 92%;
-  max-width: 1140px;
+  max-width: 1280px;
   margin: 0 auto;
   box-sizing: border-box;
 }
@@ -200,7 +200,8 @@ a:hover {
   height: clamp(120px, 18vw, 230px) !important;
   border-radius: 50% !important;
   object-fit: cover !important;
-  background-color: #ffffff;
+  background-color: transparent;
+  opacity: 0.55; /* ← これを追加（0に近いほど透明、1で不透明） */
   z-index: 1;
 }
 
@@ -212,7 +213,8 @@ a:hover {
   height: clamp(110px, 16vw, 210px) !important;
   border-radius: 50% !important;
   object-fit: cover !important;
-  background-color: #ffffff;
+  background-color: transparent;
+  opacity: 0.55; /* ← これを追加（0に近いほど透明、1で不透明） */
   z-index: 1;
 }
 
@@ -229,8 +231,10 @@ a:hover {
   border-bottom: 1.5px solid #222222;
 }
 
+/* --- 基本のリスト（Activityページなど：PCでは横並び・写真は右） --- */
 .list-item {
   display: flex;
+  flex-direction: row;       /* 横並び */
   justify-content: space-between;
   align-items: flex-start;
   gap: clamp(16px, 3vw, 32px);
@@ -256,6 +260,23 @@ a:hover {
   border: 1px solid #cccccc;
   background-color: #ffffff;
   display: block;
+}
+
+/* --- Researchページ専用：縦並び（テキスト → 引用文献 → 図） --- */
+.list-item.column {
+  flex-direction: column;
+  gap: 20px;
+}
+
+.list-item.column .list-item-text {
+  width: 100%;
+}
+
+.list-item.column .list-item-photo {
+  flex: none;
+  width: 100%;
+  max-width: 900px;          /* 図が大きくなりすぎない上限幅 */
+  margin: 0 auto;            /* 中央揃え（左揃えにしたい場合はこの行を削除） */
 }
 
 /* --- 研究テーマごとの引用文献 --- */
@@ -303,7 +324,7 @@ a:hover {
   }
   .hero-photo-tr,
   .hero-photo-bl {
-    opacity: 0.8;
+    opacity: 0.55;
   }
   .list-item {
     flex-direction: column;
