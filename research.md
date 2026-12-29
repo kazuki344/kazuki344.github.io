@@ -27,17 +27,4 @@ alt_url: /en/research/
     </div>
   </div>
 
-  <div class="section-title">○○に関する研究</div>
-  <div class="list-item column">
-    <div class="list-item-text">
-      <p>○○を研究しています。</p>
-      <div class="references">
-        <p>○○ら (20XX) ○○学会第XX回講演会</p>
-        <p>○○ら (20XX) ○○学会第XX回講演会</p>
-      </div>
-    </div>
-    <div class="list-item-photo">
-      <img src="{{ '/images/research_2.jpg' | relative_url }}" alt="Research Figure">
-    </div>
-  </div>
 </div>
