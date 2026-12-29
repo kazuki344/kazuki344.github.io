@@ -26,9 +26,12 @@ alt_url: /en/
   </div>
 </div>
 
-<div class="section-list" style="padding-top: 16px; padding-bottom: 48px;">
-  <div class="section-title">News</div>
-  <div class="list-item">
-    <div class="list-item-text">2027年1月 個人ホームページを開設しました。</div>
+<div class="section-list" style="padding-top: 24px; padding-bottom: 48px;">
+  <div class="section-title" style="border-bottom: none; margin-bottom: 4px;">News</div>
+  <div class="news-list">
+    <div class="list-item">
+      <div class="list-item-text">2027年1月 個人ホームページを開設しました。</div>
+    </div>
+    <!-- 項目が増えたらこの下に <div class="list-item">...</div> を追加 -->
   </div>
 </div>
