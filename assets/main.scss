@@ -133,18 +133,19 @@ a:hover {
   background-color: rgba(255, 255, 255, 0.15);
 }
 
-/* --- Topページ上部：ダークグレー背景＋右上・左下の丸い写真 --- */
+/* --- Topページ上部：ダークグレー背景＋右上・左下の丸い写真（重なり解消） --- */
 .hero-banner {
   background-color: #222222;
   color: #ffffff;
   position: relative;
   overflow: hidden;
   min-height: 260px;
-  padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 40px);
+  /* 左右に広めの余白を取り、テキストが丸い写真と重ならないようにする */
+  padding: clamp(32px, 5vw, 52px) clamp(24px, 14vw, 170px);
   display: flex;
   align-items: center;
   justify-content: center;
-  max-width: 1140px;
+  max-width: 1280px;
   width: 92%;
   margin: 0 auto;
   box-sizing: border-box;
@@ -153,19 +154,37 @@ a:hover {
 .hero-profile {
   position: relative;
   z-index: 2;
-  width: 90%;
-  max-width: 560px;
+  width: 100%;
+  max-width: 720px; /* 幅を広げてゆったり表示 */
   line-height: 1.85;
   font-size: clamp(14px, 1.8vw, 15.5px);
   overflow-wrap: break-word;
 }
 
-.hero-profile h2 {
-  color: #ffffff;
-  margin: 0 0 10px 0;
-  font-size: clamp(22px, 2.5vw, 26px);
-  font-weight: 500;
-  letter-spacing: 0.04em;
+/* 右上の丸い写真（角の外側へ少し逃がす） */
+.hero-photo-tr {
+  position: absolute !important;
+  top: -55px;
+  right: -55px;
+  width: clamp(120px, 16vw, 210px) !important;
+  height: clamp(120px, 16vw, 210px) !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+/* 左下の丸い写真（角の外側へ少し逃がす） */
+.hero-photo-bl {
+  position: absolute !important;
+  bottom: -55px;
+  left: -55px;
+  width: clamp(110px, 15vw, 190px) !important;
+  height: clamp(110px, 15vw, 190px) !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  opacity: 0.6;
+  z-index: 1;
 }
 
 /* Topページ内のリンク（強調を抑えめに） */
@@ -216,6 +235,21 @@ a:hover {
   background-color: transparent;
   opacity: 0.55; /* ← これを追加（0に近いほど透明、1で不透明） */
   z-index: 1;
+}
+
+/* --- Newsセクション（上下を太い線、項目間を細い線） --- */
+.news-list {
+  border-top: 2px solid #222222;    /* 上の太い線 */
+  border-bottom: 2px solid #222222; /* 下の太い線 */
+}
+
+.news-list .list-item {
+  border-bottom: 1px solid #999999; /* 中の項目ごとの細い線 */
+  padding: 14px 0;
+}
+
+.news-list .list-item:last-child {
+  border-bottom: none; /* 一番下の項目は親の太い線だけ見せるため細い線を消す */
 }
 
 /* --- 共通：縦並び・細い黒線で区切るリスト --- */
